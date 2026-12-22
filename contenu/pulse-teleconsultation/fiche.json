@@ -1,0 +1,523 @@
+{
+  "titre": "La téléconsultation dans Pulse",
+  "resume": "Planifier, rejoindre et mener une téléconsultation.",
+  "logiciel": "Pulse",
+  "thematique": "Procédures",
+  "publics": [
+    "Tous"
+  ],
+  "version": 2,
+  "date": "2026-12-22",
+  "note": "Captures placées sous chaque geste, textes accordés aux écrans.",
+  "pdf_telechargeable": false,
+  "masques": {
+    "3": [
+      [
+        0.1757,
+        0.6112,
+        0.2458,
+        0.6237
+      ],
+      [
+        0.689,
+        0.4892,
+        0.7429,
+        0.5074
+      ]
+    ],
+    "4": [
+      [
+        0.145,
+        0.1893,
+        0.2015,
+        0.2007
+      ],
+      [
+        0.4432,
+        0.1414,
+        0.5157,
+        0.1494
+      ],
+      [
+        0.7252,
+        0.1414,
+        0.8058,
+        0.1494
+      ],
+      [
+        0.838,
+        0.1414,
+        0.8807,
+        0.1494
+      ],
+      [
+        0.1732,
+        0.3506,
+        0.2699,
+        0.3649
+      ],
+      [
+        0.2297,
+        0.4247,
+        0.3223,
+        0.4418
+      ],
+      [
+        0.2861,
+        0.5701,
+        0.3546,
+        0.5872
+      ],
+      [
+        0.1483,
+        0.1927,
+        0.1998,
+        0.2007
+      ]
+    ],
+    "6": [
+      [
+        0.7252,
+        0.6545,
+        0.8058,
+        0.6648
+      ]
+    ],
+    "7": [
+      [
+        0.7212,
+        0.2395,
+        0.7977,
+        0.2486
+      ]
+    ],
+    "8": [
+      [
+        0.1732,
+        0.1813,
+        0.4996,
+        0.1893
+      ],
+      [
+        0.1732,
+        0.4373,
+        0.4996,
+        0.4453
+      ],
+      [
+        0.7977,
+        0.1961,
+        0.8703,
+        0.2018
+      ],
+      [
+        0.7977,
+        0.4515,
+        0.8703,
+        0.4584
+      ],
+      [
+        0.1193,
+        0.2936,
+        0.3062,
+        0.3649
+      ],
+      [
+        0.1193,
+        0.5485,
+        0.3062,
+        0.6192
+      ],
+      [
+        0.6978,
+        0.2246,
+        0.8259,
+        0.2417
+      ],
+      [
+        0.8259,
+        0.2246,
+        0.8807,
+        0.2497
+      ],
+      [
+        0.6978,
+        0.3022,
+        0.8807,
+        0.358
+      ],
+      [
+        0.6978,
+        0.4806,
+        0.8259,
+        0.4977
+      ],
+      [
+        0.8259,
+        0.4806,
+        0.8807,
+        0.5051
+      ],
+      [
+        0.6978,
+        0.5576,
+        0.8807,
+        0.6146
+      ]
+    ],
+    "9": [
+      [
+        0.1193,
+        0.2155,
+        0.3666,
+        0.2936
+      ],
+      [
+        0.2337,
+        0.3375,
+        0.419,
+        0.3478
+      ],
+      [
+        0.1209,
+        0.4835,
+        0.1732,
+        0.4949
+      ],
+      [
+        0.1966,
+        0.48,
+        0.2337,
+        0.4971
+      ],
+      [
+        0.7542,
+        0.3706,
+        0.838,
+        0.3808
+      ]
+    ],
+    "10": [
+      [
+        0.4835,
+        0.1277,
+        0.5641,
+        0.1403
+      ],
+      [
+        0.1273,
+        0.3592,
+        0.2143,
+        0.3751
+      ],
+      [
+        0.3046,
+        0.5279,
+        0.3465,
+        0.5348
+      ],
+      [
+        0.6301,
+        0.5542,
+        0.6688,
+        0.5621
+      ],
+      [
+        0.1225,
+        0.6454,
+        0.2111,
+        0.6591
+      ]
+    ],
+    "11": [
+      [
+        0.7776,
+        0.1186,
+        0.8541,
+        0.13
+      ],
+      [
+        0.1209,
+        0.2702,
+        0.2659,
+        0.2862
+      ],
+      [
+        0.4512,
+        0.2657,
+        0.5359,
+        0.2919
+      ],
+      [
+        0.7413,
+        0.2845,
+        0.8461,
+        0.2925
+      ],
+      [
+        0.7695,
+        0.3888,
+        0.8541,
+        0.4002
+      ],
+      [
+        0.3102,
+        0.4014,
+        0.5238,
+        0.4151
+      ],
+      [
+        0.3449,
+        0.5074,
+        0.3989,
+        0.516
+      ]
+    ],
+    "12": [
+      [
+        0.1789,
+        0.1688,
+        0.8807,
+        0.179
+      ],
+      [
+        0.1193,
+        0.1995,
+        0.8807,
+        0.3694
+      ],
+      [
+        0.1612,
+        0.4379,
+        0.8058,
+        0.447
+      ],
+      [
+        0.2015,
+        0.6705,
+        0.8058,
+        0.6796
+      ]
+    ]
+  },
+  "icone": "💻",
+  "captures": true,
+  "chapitres": [
+    {
+      "id": "planifier",
+      "titre": "Planifier une téléconsultation et inviter le salarié",
+      "pages": [
+        3,
+        4
+      ],
+      "icone": "📅",
+      "essentiel": "<ol><li>Dans le module de planification, cochez la case de la colonne téléconsultation (icône caméra violette), sur la ligne du rendez-vous.[[3a|La colonne à cocher est encadrée en rouge.]]</li><li>Créez le document de convocation.</li><li>Pulse demande s'il faut envoyer l'invitation par e-mail au salarié : cliquez sur « Oui ».[[4a]]</li></ol><p class=\"alerte\">Deux e-mails partent : la convocation, vers le destinataire standard, et l'invitation avec le lien, à l'adresse du salarié.</p><h4>L'e-mail reçu par le salarié</h4><p>Il contient un lien sécurisé, avec la date et l'heure du rendez-vous pour rappel.</p>[[4b]]<p>Le modèle de cet e-mail est disponible et modifiable dans Pulse.</p>[[4c]]"
+    },
+    {
+      "id": "salarie",
+      "titre": "Guider le salarié pour rejoindre la séance",
+      "pages": [
+        5,
+        6
+      ],
+      "icone": "🙋",
+      "essentiel": "<ol><li>Dans l'e-mail d'invitation, le salarié clique sur « Cliquez ici pour rejoindre ».</li><li>La première fois seulement, il coche la case de consentement. Puis il clique sur « Rejoindre l'appel ».[[5b]]</li><li>Il choisit son micro et sa caméra, et autorise le navigateur à y accéder. Selon l'option choisie, la question n'est plus posée la fois suivante.[[6a|« Allow while visiting the site » : autoriser à chaque visite. « Allow this time » : autoriser cette fois. « Never allow » : refuser.]]</li><li>Il attend en salle d'attente que le professionnel de santé le fasse entrer.[[6b]]</li></ol><p class=\"note\">Aucun accès au portail salarié n'est nécessaire.</p>"
+    },
+    {
+      "id": "rejoindre",
+      "titre": "Rejoindre et faire entrer le salarié (professionnel de santé)",
+      "pages": [
+        8,
+        9,
+        10
+      ],
+      "icone": "🚪",
+      "essentiel": "<ol><li>Ouvrez « Visites médicales ». Les rendez-vous en téléconsultation portent une icône caméra violette ou une coche dans la dernière colonne.[[8a|Les flèches montrent les deux indications.]]</li><li>Si le salarié est déjà connecté, l'icône de téléconsultation apparaît dans la colonne « Statut », et vous recevez une notification (30 secondes de délai au maximum).[[8b]]</li><li>Cliquez sur « Rejoindre », au-dessus de la liste. Le statut de l'examen indique alors que la téléconsultation a commencé.[[9a]]</li><li>Confirmez micro et caméra, autorisez le navigateur. Selon l'option choisie, la question n'est plus posée la fois suivante.[[10a]]</li><li>Le salarié est dans la salle d'attente : faites-le entrer. La consultation démarre.[[10b]]</li></ol><p class=\"alerte\">« Rejoindre » est réservé au professionnel de santé lié au rendez-vous.</p><p class=\"alerte\">Ne désactivez pas les options de téléconsultation dans le paramétrage de la page.</p>[[8c|Le paramétrage de la page « Visites médicales ».]]"
+    },
+    {
+      "id": "examen",
+      "titre": "Mener l'examen pendant la visio",
+      "pages": [
+        7,
+        10,
+        11,
+        12
+      ],
+      "icone": "🩺",
+      "essentiel": "<ul><li>Chacun voit l'autre en grand et sa propre caméra en petit, en bas à droite. Vous pouvez aussi échanger par messages.[[7a|Ce que voit le salarié.]]</li><li>Pour poursuivre l'examen, cliquez sur « Réduire », en haut à droite de la fenêtre vidéo. Elle passe dans un petit volet.[[11a|La vidéo réduite, en bas à droite.]]</li><li>Déplacez ce volet où vous voulez et continuez la saisie.[[11b|La vidéo déplacée au-dessus de l'examen.]]</li><li>À la fin de l'examen, la téléconsultation est fermée et le salarié voit « Téléconsultation terminée ».[[7b]]</li></ul><p class=\"note\">La téléconsultation apparaît dans les détails de l'examen.</p>"
+    },
+    {
+      "id": "messages",
+      "titre": "Comprendre un message bloquant",
+      "pages": [
+        5,
+        9,
+        12,
+        13
+      ],
+      "icone": "⚠️",
+      "essentiel": "<h4>« L'invitation à la téléconsultation n'est pas encore active »</h4><ul><li>Vous ou le salarié êtes en avance, hors de la plage horaire. Il faut rester sur la page : un avertissement s'affiche dès que le médecin commence.[[13a]]</li></ul><h4>« Veuillez attendre que le salarié rejoigne… »</h4><ul><li>Vous avez rejoint la téléconsultation, mais le salarié pas encore.[[9b]]</li></ul><h4>« Téléconsultation terminée »</h4><ul><li>Le salarié essaie de rejoindre une séance déjà finie. Il clique sur « Rejoindre l'appel »…[[12b]]</li><li>… et ce message s'affiche.[[12c]]</li></ul>"
+    }
+  ],
+  "retouches": {
+    "13": {
+      "caches": [
+        [
+          0.1641,
+          0.1619,
+          0.659,
+          0.1721
+        ]
+      ]
+    }
+  },
+  "vues": {
+    "3a": [
+      3,
+      0.1183,
+      0.4709,
+      0.8808,
+      0.6634
+    ],
+    "4a": [
+      4,
+      0.1178,
+      0.0858,
+      0.8817,
+      0.2732
+    ],
+    "4b": [
+      4,
+      0.1178,
+      0.3272,
+      0.5091,
+      0.6043
+    ],
+    "4c": [
+      4,
+      0.1178,
+      0.6634,
+      0.8817,
+      0.7704
+    ],
+    "5b": [
+      5,
+      0.1183,
+      0.5126,
+      0.8768,
+      0.7897
+    ],
+    "6a": [
+      6,
+      0.1178,
+      0.0848,
+      0.8776,
+      0.5401
+    ],
+    "6b": [
+      6,
+      0.1178,
+      0.5931,
+      0.8776,
+      0.859
+    ],
+    "8a": [
+      8,
+      0.1178,
+      0.1622,
+      0.8817,
+      0.367
+    ],
+    "8b": [
+      8,
+      0.1178,
+      0.4352,
+      0.8817,
+      0.64
+    ],
+    "9a": [
+      9,
+      0.1183,
+      0.1123,
+      0.8808,
+      0.2855
+    ],
+    "10a": [
+      10,
+      0.1178,
+      0.0858,
+      0.8803,
+      0.4749
+    ],
+    "10b": [
+      10,
+      0.1178,
+      0.5279,
+      0.731,
+      0.752
+    ],
+    "8c": [
+      8,
+      0.1178,
+      0.6767,
+      0.2348,
+      0.8661
+    ],
+    "7a": [
+      7,
+      0.121,
+      0.1469,
+      0.8808,
+      0.4271
+    ],
+    "11a": [
+      11,
+      0.1183,
+      0.0868,
+      0.8808,
+      0.37
+    ],
+    "11b": [
+      11,
+      0.1183,
+      0.3792,
+      0.8808,
+      0.6614
+    ],
+    "7b": [
+      7,
+      0.1183,
+      0.4841,
+      0.8768,
+      0.752
+    ],
+    "13a": [
+      13,
+      0.1183,
+      0.1622,
+      0.8808,
+      0.2478
+    ],
+    "9b": [
+      9,
+      0.1183,
+      0.3242,
+      0.8768,
+      0.5901
+    ],
+    "12b": [
+      12,
+      0.1178,
+      0.4362,
+      0.8817,
+      0.6787
+    ],
+    "12c": [
+      12,
+      0.1178,
+      0.6868,
+      0.8817,
+      0.9222
+    ]
+  }
+}

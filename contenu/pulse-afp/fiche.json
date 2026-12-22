@@ -1,0 +1,113 @@
+{
+  "titre": "Guide de saisie des actions de formation et de prévention (AFP)",
+  "resume": "Créer une AFP, convoquer les salariés, saisir les présences et générer les attestations.",
+  "logiciel": "Pulse",
+  "thematique": "Procédures",
+  "publics": [
+    "Tous"
+  ],
+  "version": 2,
+  "date": "2026-12-22",
+  "note": "Captures placées sous chaque geste.",
+  "pdf_telechargeable": true,
+  "captures": true,
+  "icone": "🎓",
+  "masques": {},
+  "chapitres": [
+    {
+      "id": "creer-afp",
+      "titre": "Créer l'AFP",
+      "pages": [
+        1
+      ],
+      "icone": "✍️",
+      "essentiel": "<ol><li>Icône AMT [[.coeur]] (cœur sur la main), puis « Gestion des sensibilisations ».</li><li>Cliquez sur le menu [[.menu]], puis « Ajouter ».</li><li>Onglet [[.general]] (« Général »), champ « Sensibilisation » : choisissez le type, INTER (plusieurs adhérents regroupés) ou INTRA (un seul adhérent).</li><li>Renseignez l'auteur de la sensibilisation : c'est le nom qui apparaîtra sur les attestations délivrées.</li><li>Statut : « Créé ».</li><li>Menu [[.menu]], puis « Sauvegarder ».</li></ol>"
+    },
+    {
+      "id": "planifier-afp",
+      "titre": "Planifier la date et le lieu",
+      "pages": [
+        1
+      ],
+      "icone": "📅",
+      "essentiel": "<p>Toujours dans l'onglet [[.general]] :</p><ol><li><strong>Jours</strong> : cliquez sur [[.plus]]. Saisissez la date, le créneau horaire, le type de formation (AFP), l'intervenant principal et la liste des participants (tous les collaborateurs ASMT et l'intervenant principal), puis sauvegardez. La sauvegarde met l'AFP au planning de tous les participants.</li><li><strong>Localisations</strong> : cliquez sur [[.plus]]. Saisissez l'adresse du lieu de l'AFP ou, si elle a lieu dans l'entreprise, cochez « adresse de l'adhérent ». Sauvegardez.</li><li><strong>Paramètres</strong> : ne rien renseigner.</li><li>Passez le statut de l'AFP à « Planifié » dans l'onglet [[.general]], puis menu [[.menu]] et « Sauvegarder ».</li></ol><p class=\"alerte\">Un créneau horaire = une AFP.</p>"
+    },
+    {
+      "id": "convoquer",
+      "titre": "Ajouter les salariés et les convoquer",
+      "pages": [
+        1,
+        2
+      ],
+      "icone": "📨",
+      "essentiel": "<ol><li>Onglet [[.participants]]. En INTER, renseignez les adhérents un par un pour faire apparaître leurs salariés.</li><li>Maintenez la touche Ctrl, cliquez sur chaque salarié à convoquer, puis cliquez-glissez la sélection à gauche de l'écran.</li><li>La liste peut évoluer : pour retirer un salarié, cliquez dessus, puis menu [[.menu]] et « Supprimer ». Il disparaît de la liste.</li><li>Menu [[.menu]], « Créer des convocations » : la liste des convoqués est générée dans les documents. Envoyez-la à l'employeur.</li><li>Cochez « Convoqué » une fois la convocation envoyée.[[convoque]]</li><li>Menu [[.menu]] : créez la feuille d'émargement. Elle est générée et disponible dans les documents.</li></ol><p class=\"alerte\">En amont, vérifiez l'historique de tous les saisonniers avant de les convoquer.</p><p class=\"note\">Le jour de l'AFP, chaque personne qui enregistre les salariés à leur arrivée a la feuille d'émargement et y coche chaque présent.</p>"
+    },
+    {
+      "id": "cloturer",
+      "titre": "Après l'AFP : présences, attestations, clôture",
+      "pages": [
+        2
+      ],
+      "icone": "✅",
+      "essentiel": "<ol><li>Une fois l'AFP terminée, onglet [[.general]] : passez le statut à « Publié/Réalisé ».</li><li>Récupérez la feuille d'émargement auprès des intervenants.</li><li>Onglet [[.participants]] : pour chaque salarié, « Présent » Oui et « Réussi » coché ; ou « Présent » Non avec le motif d'absence.[[presence|1re ligne : salarié présent. 2e ligne : salarié absent.]]</li><li>Menu [[.menu]], « Créer attestation AFP » : toutes les attestations sont générées dans les documents.</li><li>Une fois tous les documents envoyés aux salariés et à l'employeur : onglet [[.general]], statut « Clôturé ».</li></ol><p class=\"note\">L'onglet [[.documents]] regroupe les documents générés : feuille d'émargement, convocations, certificats de sensibilisation.</p>"
+    }
+  ],
+  "vues": {
+    "coeur": [
+      1,
+      0.0539,
+      0.1153,
+      0.1403,
+      0.1824
+    ],
+    "convoque": [
+      2,
+      0.2526,
+      0.2392,
+      0.3297,
+      0.3101
+    ],
+    "presence": [
+      2,
+      0.0918,
+      0.7216,
+      0.8617,
+      0.8302
+    ],
+    "menu": [
+      1,
+      0.3824,
+      0.1356,
+      0.4263,
+      0.1697
+    ],
+    "plus": [
+      1,
+      0.3737,
+      0.4462,
+      0.4163,
+      0.4804
+    ],
+    "general": [
+      1,
+      0.8743,
+      0.7883,
+      0.9688,
+      0.8214
+    ],
+    "participants": [
+      2,
+      0.1553,
+      0.6401,
+      0.2911,
+      0.6747
+    ],
+    "documents": [
+      2,
+      0.0255,
+      0.4739,
+      0.1694,
+      0.5131
+    ]
+  }
+}

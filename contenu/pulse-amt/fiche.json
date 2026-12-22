@@ -1,0 +1,1310 @@
+{
+  "titre": "Guide de saisie des AMT",
+  "resume": "Demander une intervention, créer et suivre un dossier AMT, planifier le rendez-vous et enregistrer le temps passé.",
+  "logiciel": "Pulse",
+  "thematique": "Procédures",
+  "publics": [
+    "Tous"
+  ],
+  "version": 2,
+  "date": "2026-12-22",
+  "note": "Captures placées sous chaque geste, textes accordés aux écrans.",
+  "pdf_telechargeable": false,
+  "masques": {
+    "9": [
+      [
+        0.44,
+        0.795,
+        0.61,
+        0.86
+      ],
+      [
+        0.2263,
+        0.3006,
+        0.2586,
+        0.3113
+      ],
+      [
+        0.2486,
+        0.3006,
+        0.2834,
+        0.3103
+      ],
+      [
+        0.4555,
+        0.806,
+        0.5029,
+        0.8156
+      ],
+      [
+        0.4943,
+        0.806,
+        0.5203,
+        0.8156
+      ],
+      [
+        0.5111,
+        0.806,
+        0.5673,
+        0.8156
+      ],
+      [
+        0.4555,
+        0.813,
+        0.5106,
+        0.8227
+      ]
+    ],
+    "10": [
+      [
+        0.04,
+        0.14,
+        0.735,
+        0.325
+      ],
+      [
+        0.735,
+        0.105,
+        0.96,
+        0.24
+      ],
+      [
+        0.7813,
+        0.1183,
+        0.8267,
+        0.1289
+      ],
+      [
+        0.8167,
+        0.1183,
+        0.8498,
+        0.1281
+      ],
+      [
+        0.8395,
+        0.1183,
+        0.8672,
+        0.1281
+      ],
+      [
+        0.7608,
+        0.1316,
+        0.7859,
+        0.1416
+      ],
+      [
+        0.7762,
+        0.1318,
+        0.8324,
+        0.1416
+      ],
+      [
+        0.7614,
+        0.1397,
+        0.8518,
+        0.1501
+      ],
+      [
+        0.7699,
+        0.1519,
+        0.7976,
+        0.1628
+      ],
+      [
+        0.7876,
+        0.1519,
+        0.8201,
+        0.1618
+      ],
+      [
+        0.8361,
+        0.164,
+        0.8766,
+        0.1739
+      ],
+      [
+        0.2055,
+        0.1802,
+        0.242,
+        0.19
+      ],
+      [
+        0.2423,
+        0.1802,
+        0.2782,
+        0.19
+      ],
+      [
+        0.598,
+        0.1769,
+        0.6334,
+        0.188
+      ],
+      [
+        0.598,
+        0.1834,
+        0.6329,
+        0.1932
+      ],
+      [
+        0.2018,
+        0.2521,
+        0.2472,
+        0.2627
+      ],
+      [
+        0.2369,
+        0.2519,
+        0.27,
+        0.2619
+      ],
+      [
+        0.4276,
+        0.2521,
+        0.4575,
+        0.2617
+      ],
+      [
+        0.598,
+        0.2519,
+        0.6337,
+        0.2629
+      ],
+      [
+        0.598,
+        0.2583,
+        0.6329,
+        0.2682
+      ]
+    ],
+    "20": [
+      [
+        0.2,
+        0.6,
+        0.335,
+        0.635
+      ],
+      [
+        0.735,
+        0.622,
+        0.955,
+        0.682
+      ],
+      [
+        0.8595,
+        0.1227,
+        0.9265,
+        0.1334
+      ],
+      [
+        0.1804,
+        0.2666,
+        0.2095,
+        0.2762
+      ],
+      [
+        0.2007,
+        0.2666,
+        0.2329,
+        0.2754
+      ],
+      [
+        0.1804,
+        0.3051,
+        0.2095,
+        0.3147
+      ],
+      [
+        0.2007,
+        0.3051,
+        0.2329,
+        0.3141
+      ],
+      [
+        0.2189,
+        0.6158,
+        0.2483,
+        0.6252
+      ],
+      [
+        0.2377,
+        0.6158,
+        0.2597,
+        0.6252
+      ],
+      [
+        0.2825,
+        0.6156,
+        0.3161,
+        0.6252
+      ],
+      [
+        0.2007,
+        0.6212,
+        0.2452,
+        0.6317
+      ],
+      [
+        0.7386,
+        0.6668,
+        0.7757,
+        0.6766
+      ],
+      [
+        0.7657,
+        0.6672,
+        0.8133,
+        0.6766
+      ]
+    ],
+    "21": [
+      [
+        0.595,
+        0.615,
+        0.695,
+        0.675
+      ],
+      [
+        0.595,
+        0.72,
+        0.695,
+        0.778
+      ],
+      [
+        0.5128,
+        0.3121,
+        0.5425,
+        0.3268
+      ],
+      [
+        0.5325,
+        0.3121,
+        0.571,
+        0.3268
+      ],
+      [
+        0.5325,
+        0.3883,
+        0.5716,
+        0.3993
+      ],
+      [
+        0.6582,
+        0.6359,
+        0.6893,
+        0.6464
+      ],
+      [
+        0.6348,
+        0.6436,
+        0.6585,
+        0.6536
+      ],
+      [
+        0.6046,
+        0.6577,
+        0.6511,
+        0.6689
+      ],
+      [
+        0.6582,
+        0.7379,
+        0.6893,
+        0.7483
+      ],
+      [
+        0.6348,
+        0.7455,
+        0.6585,
+        0.7556
+      ],
+      [
+        0.6,
+        0.7522,
+        0.6539,
+        0.7634
+      ],
+      [
+        0.6,
+        0.7596,
+        0.6511,
+        0.7709
+      ],
+      [
+        0.325,
+        0.298,
+        0.585,
+        0.445
+      ]
+    ],
+    "6": [
+      [
+        0.4051,
+        0.6607,
+        0.443,
+        0.6699
+      ],
+      [
+        0.163,
+        0.8944,
+        0.199,
+        0.9041
+      ],
+      [
+        0.1881,
+        0.8946,
+        0.2252,
+        0.9041
+      ]
+    ],
+    "7": [
+      [
+        0.5678,
+        0.127,
+        0.6192,
+        0.1384
+      ],
+      [
+        0.6097,
+        0.1272,
+        0.6622,
+        0.1384
+      ],
+      [
+        0.6913,
+        0.2388,
+        0.7389,
+        0.249
+      ],
+      [
+        0.1673,
+        0.2936,
+        0.2081,
+        0.3048
+      ],
+      [
+        0.1984,
+        0.2936,
+        0.2269,
+        0.3038
+      ],
+      [
+        0.372,
+        0.258,
+        0.56,
+        0.278
+      ]
+    ],
+    "8": [
+      [
+        0.5522,
+        0.2325,
+        0.5966,
+        0.2426
+      ],
+      [
+        0.5881,
+        0.2325,
+        0.6234,
+        0.2426
+      ]
+    ],
+    "11": [
+      [
+        0.7674,
+        0.2104,
+        0.839,
+        0.2216
+      ],
+      [
+        0.2192,
+        0.3698,
+        0.2509,
+        0.3802
+      ],
+      [
+        0.2409,
+        0.3698,
+        0.2754,
+        0.3794
+      ],
+      [
+        0.2192,
+        0.4133,
+        0.2509,
+        0.4237
+      ],
+      [
+        0.2409,
+        0.4133,
+        0.2754,
+        0.4227
+      ],
+      [
+        0.7996,
+        0.5384,
+        0.8794,
+        0.55
+      ],
+      [
+        0.667,
+        0.624,
+        0.7018,
+        0.6349
+      ],
+      [
+        0.6921,
+        0.624,
+        0.7298,
+        0.6339
+      ]
+    ],
+    "12": [
+      [
+        0.8081,
+        0.1221,
+        0.8883,
+        0.1338
+      ],
+      [
+        0.8053,
+        0.4985,
+        0.8857,
+        0.5102
+      ],
+      [
+        0.1018,
+        0.6934,
+        0.1371,
+        0.7044
+      ],
+      [
+        0.1018,
+        0.6998,
+        0.1363,
+        0.7096
+      ],
+      [
+        0.1496,
+        0.6998,
+        0.1847,
+        0.7096
+      ],
+      [
+        0.1496,
+        0.6934,
+        0.1853,
+        0.7044
+      ]
+    ],
+    "13": [
+      [
+        0.8669,
+        0.3953,
+        0.9362,
+        0.406
+      ],
+      [
+        0.6981,
+        0.4675,
+        0.7295,
+        0.4775
+      ],
+      [
+        0.7192,
+        0.4675,
+        0.7531,
+        0.4767
+      ]
+    ],
+    "15": [
+      [
+        0.8595,
+        0.1491,
+        0.9262,
+        0.1598
+      ],
+      [
+        0.1522,
+        0.1842,
+        0.1827,
+        0.194
+      ],
+      [
+        0.1724,
+        0.1842,
+        0.2053,
+        0.1934
+      ],
+      [
+        0.6653,
+        0.1961,
+        0.6964,
+        0.2063
+      ],
+      [
+        0.6856,
+        0.1961,
+        0.7161,
+        0.2053
+      ],
+      [
+        0.8575,
+        0.4735,
+        0.9245,
+        0.4844
+      ]
+    ],
+    "16": [
+      [
+        0.1659,
+        0.1324,
+        0.1967,
+        0.1422
+      ],
+      [
+        0.1864,
+        0.1324,
+        0.2195,
+        0.1416
+      ],
+      [
+        0.6189,
+        0.1671,
+        0.65,
+        0.1773
+      ],
+      [
+        0.6397,
+        0.1673,
+        0.6702,
+        0.1763
+      ],
+      [
+        0.8666,
+        0.4921,
+        0.9339,
+        0.5029
+      ],
+      [
+        0.1534,
+        0.5299,
+        0.1842,
+        0.5402
+      ],
+      [
+        0.1739,
+        0.5299,
+        0.207,
+        0.5394
+      ],
+      [
+        0.6092,
+        0.5672,
+        0.6405,
+        0.5777
+      ],
+      [
+        0.63,
+        0.5672,
+        0.6608,
+        0.5764
+      ],
+      [
+        0.268,
+        0.2,
+        0.402,
+        0.255
+      ],
+      [
+        0.268,
+        0.604,
+        0.38,
+        0.66
+      ]
+    ],
+    "18": [
+      [
+        0.854,
+        0.0899,
+        0.9205,
+        0.1007
+      ],
+      [
+        0.3791,
+        0.1665,
+        0.4102,
+        0.1769
+      ],
+      [
+        0.3996,
+        0.1665,
+        0.4302,
+        0.1759
+      ]
+    ],
+    "19": [
+      [
+        0.2015,
+        0.4036,
+        0.2554,
+        0.4157
+      ],
+      [
+        0.2488,
+        0.4036,
+        0.3176,
+        0.4157
+      ]
+    ],
+    "22": [
+      [
+        0.1046,
+        0.8739,
+        0.1388,
+        0.8835
+      ],
+      [
+        0.1288,
+        0.8739,
+        0.1708,
+        0.8835
+      ],
+      [
+        0.1046,
+        0.8908,
+        0.1388,
+        0.9002
+      ],
+      [
+        0.1288,
+        0.8908,
+        0.1708,
+        0.9002
+      ],
+      [
+        0.1046,
+        0.9041,
+        0.1434,
+        0.9137
+      ],
+      [
+        0.134,
+        0.9041,
+        0.1693,
+        0.9137
+      ],
+      [
+        0.1591,
+        0.9041,
+        0.1924,
+        0.9137
+      ],
+      [
+        0.1049,
+        0.9106,
+        0.1366,
+        0.92
+      ]
+    ]
+  },
+  "chapitres": [
+    {
+      "id": "se-reperer",
+      "titre": "Se repérer dans Pulse",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "icone": "🧭",
+      "essentiel": "<ul><li>À l'ouverture de Pulse s'affiche votre tableau de bord. Son contenu dépend de votre profil (droits associés). Il donne une vue sur les activités, vos visites, votre effectif, et permet de faire des rapports et requêtes. Naviguez avec le menu principal, en haut de l'écran.[[2a|Le tableau de bord. Le menu principal est la barre d'icônes, en haut.]]</li><li><strong>Se déconnecter</strong> : flèche à droite de votre nom (repère 1), puis « Fermeture de session ».<br><strong>Personnaliser le tableau de bord</strong> : icône Paramètres (repère 2).[[3a|1 : votre session. 2 : les paramètres.]]</li><li>Dans le menu « Configuration » qui s'ouvre (blocs Nombre de visites, AMT, Visites par mois, Type de visites, Salariés par catégorie, Prochaines activités…), affichez ou masquez chaque bloc, glissez-déposez pour changer l'ordre, puis cliquez sur « Sauvegarder la configuration ». Elle vous est personnelle et reprise à la prochaine ouverture.[[4a|Le menu « Configuration ».]]</li></ul><h4>Le menu principal</h4><ul><li>[[.goutte]] <strong>La goutte</strong>, en haut à gauche : activité médicale et messagerie interne, avec les tâches à réaliser.</li><li>14 icônes, selon les droits de votre profil, dont [[.visites]] Visites du jour (les salariés à voir pendant la vacation), [[.agenda]] Agenda et [[.recherche]] Recherche (« Rechercher salarié », « Rechercher adhérent »). Ces écrans sont expliqués dans le document « Médical ».[[5a|Le menu de l'icône Recherche (loupe).]]</li><li><strong>L'icône AMT</strong> [[.coeur]] (cœur sur la main) donne accès à : Demande d'intervention, Demande d'information, Visite d'entreprise, Dossier psychosocial, Maintien dans l'emploi, Gestion des sensibilisations, Planning AMT, Enregistrement d'activités, Aperçu des prestations.[[5b|Le menu de l'icône AMT.]]</li></ul><p class=\"note\">Le contenu de ce menu varie : sur d'autres captures de ce guide, il affiche aussi « Dossier AMT », « Suivi Fiches Entreprise », « Dossier PDP » et « Aperçu plan d'action ».</p>"
+    },
+    {
+      "id": "lancer-demande",
+      "titre": "Lancer une demande d'intervention",
+      "pages": [
+        5,
+        6
+      ],
+      "icone": "✍️",
+      "essentiel": "<p class=\"alerte\">Ne faites une demande que si l'intervention doit être réalisée par un autre membre de l'équipe pluridisciplinaire que vous.</p><p>Choisissez votre point de départ :</p><ul><li><strong>Depuis le menu</strong> : icône AMT [[.coeur]], « Demande d'intervention » (repère 1), puis menu [[.menu]] (repère 2) et « Créer une demande d'intervention » (repère 3).[[6a|Depuis le menu.]]</li><li><strong>Depuis un dossier adhérent</strong> : onglet « Dossier administratif adhérent » (repère 1), menu [[.menu]] (repère 2), « Créer une demande d'intervention » (repère 3). L'adhérent est déjà sélectionné.[[6b|Depuis un dossier adhérent.]]</li><li><strong>Depuis un dossier salarié</strong> : onglet « Dossier administratif salarié » (repère 1), menu [[.menu]] (repère 2), « Créer une demande d'intervention » (repère 3). L'adhérent est déjà saisi, et le salarié aussi si l'AMT le concerne. Aussi accessible depuis la visite médicale et le menu « Résumé ».[[6c|Depuis un dossier salarié.]]</li></ul><p>Un adhérent peut aussi faire une demande depuis le Portail Adhérent.</p>"
+    },
+    {
+      "id": "remplir-demande",
+      "titre": "Remplir la demande d'intervention",
+      "pages": [
+        7,
+        8
+      ],
+      "icone": "📝",
+      "essentiel": "<p>La fenêtre « Créer une demande d'intervention » s'ouvre. Les repères ci-dessous sont les pastilles rouges de la capture.</p>[[7a|La fenêtre de demande. Remplissez d'abord le repère 2, « Objectifs ».]]<ol><li><strong>Objectifs, en premier</strong> (repère 2). Il remplit seul « Cible » (repère 3) et « Type d'intervention » (repère 4).<br>AMT1xx : action vers l'employeur (adhérent ou affilié).[[7b|Objectif AMT1xx : la cible devient « agir vers l'entreprise ».]]<span class=\"texte\">AMT4xx : action vers le travailleur (salarié ou travailleur indépendant), dont le nom s'affiche dans le champ « Salarié ».</span>[[8a|Objectif AMT4xx : la cible devient « agir vers le travailleur ».]]</li><li><strong>Délai</strong> (repère 5) : « &lt; 01 mois », « &lt; 03 mois », « &lt; 06 mois » ou « &lt; 12 mois ». « &lt; 01 mois » uniquement pour les urgences (étude de poste ou fiche d'entreprise en cas d'inaptitude envisagée).[[8b]]</li><li><strong>Attribuée à</strong> (repère 6) : pour le service prévention, toujours le nom de l'assistante du service prévention. Pour une IDEST, directement son nom.</li><li><strong>Thématique</strong> (repère 7) : en lien avec l'objectif.</li><li><strong>Origine de la demande</strong> (repère 8) : personne, instance ou situation qui la motive (Adhérent, Cellule PDP, CSE, Infirmier Santé Travail, Inspection du travail, Médecin du travail…).[[8c]]</li><li><strong>Action en lien avec</strong> (repère 9, optionnel) : seulement pour un projet de service ou un plan d'action collectif.</li><li><strong>Contact adhérent</strong> (repère 10) : choisissez parmi les contacts du dossier adhérent.</li><li><strong>Ajouter une description</strong> (repère 11) : un maximum d'informations. Elles seront reprises dans le dossier AMT une fois la demande acceptée. Si la demande a été discutée et pré-attribuée en amont avec un préventeur, indiquez son nom ici.</li><li>« Sauvegarder » (repère 13) enregistre et ferme le module. « Sauvegarder et ajouter » (repère 12) le laisse ouvert pour enchaîner une autre demande.</li></ol><p class=\"alerte\">Erreur d'objectif ? Effacez d'abord « Cible » et « Type d'intervention », puis ressaisissez l'objectif.</p><p class=\"note\">Codes réservés : AMT4L0 pour la CPDP, AMT4Q0 pour la psychologue du travail en suivi individuel (voir les procédures respectives). Un guide d'aide au remplissage des objectifs existe. Tous les champs sont obligatoires sauf « optionnel ».</p><p class=\"note\">« Charger document » (repère 14) permet de joindre un fichier, en le téléchargeant ou en le créant : selon sa classe, il sera rangé dans le dossier AMT, le dossier adhérent et/ou le dossier salarié.</p><p class=\"note\">« Adhérent » (repère 1) se remplit seul si la demande part du dossier adhérent ou salarié. Depuis un dossier salarié, le nom du salarié (« Salarié », repère 15) est aussi rempli, et la partie droite (repère 16) affiche son détail : poste, type de suivi, expositions, centre de rattachement…</p>"
+    },
+    {
+      "id": "retrouver-demande",
+      "titre": "Retrouver une demande d'intervention",
+      "pages": [
+        9,
+        10
+      ],
+      "icone": "🔎",
+      "essentiel": "<ol><li>Icône AMT [[.coeur]], puis « Demande d'intervention ».[[9a]]</li><li>Pour tout afficher : « Supprimer les filtres » [[.suppr-filtres]] (repère 1), puis « Rechercher » [[.rechercher]] (repère 2).</li><li>Filtrez si besoin par intervenant, à qui la demande est attribuée (repère 3), adhérent (repère 4), date (repère 5) ou statut (repère 6, plusieurs choix possibles).[[9b|La page de recherche des demandes.]]</li><li>Cliquez sur un en-tête de colonne (par exemple la date de la demande) pour trier la liste : ordre chronologique, ou alphabétique si la colonne contient du texte.</li><li>Cliquez sur l'œil [[.oeil]], à gauche de la ligne, pour ouvrir la demande (Ctrl + clic : nouvel onglet).</li></ol><p class=\"alerte\">La case « Masquer les demandes d'intervention validées » (repère 7) est cochée par défaut : les demandes acceptées n'apparaissent pas.</p><h4>Raccourci</h4><ol><li>Cliquez sur la goutte [[.goutte]], en haut à gauche (la pastille compte les activités à compléter), puis dans « À réaliser » sur « Demande d'intervention ».[[9c|Le volet de la goutte.]]</li><li>Vous voyez toutes les demandes qui vous sont attribuées, y compris celles lancées par un adhérent de votre effectif sur le portail. Cliquez sur le bouton [[.btn-demande]] pour voir le détail (Ctrl + clic : nouvel onglet).</li></ol>"
+    },
+    {
+      "id": "accepter-demande",
+      "titre": "Accepter une demande et créer le dossier AMT",
+      "pages": [
+        11
+      ],
+      "icone": "✅",
+      "essentiel": "<ol><li>Ouvrez la demande avec l'œil [[.oeil]] (voir l'étape précédente).</li><li>Si elle vous est adressée, le bouton [[.accepter]], en haut à droite, est actif : cliquez dessus.[[11a|La demande ouverte, avec le bouton « Accepter la demande ».]]</li><li>Le dossier AMT est créé et s'ouvre automatiquement, avec la plupart des champs déjà remplis.[[11b|Le dossier AMT créé.]]</li></ol><p class=\"note\">Un dossier AMT est toujours lié à un adhérent.</p><p class=\"note\">Les types d'intervention proposés dépendent de l'action définie dans la demande.</p>"
+    },
+    {
+      "id": "retrouver-dossier",
+      "titre": "Retrouver ou créer un dossier AMT sans demande",
+      "pages": [
+        12
+      ],
+      "icone": "📁",
+      "essentiel": "<ol><li>Ouvrez la page de recherche « Dossier AMT » : icône AMT [[.coeur]], puis « Dossier AMT ».</li><li>Pour créer un dossier : menu [[.menu]] en haut à droite, puis [[.ajouter]].</li><li>Pour tout afficher : « Supprimer les filtres » [[.suppr-filtres]], puis « Rechercher » [[.rechercher]]. Filtrez si besoin par intervenant (personne en charge du dossier), adhérent (repère 1), date (repère 2) ou statut (repère 3, plusieurs choix possibles).[[12a|La page « Dossier AMT », menu [[.menu]] ouvert sur « Ajouter ».]]</li><li>Cliquez sur un en-tête de colonne (par exemple la date de la visite) pour trier la liste : ordre chronologique, ou alphabétique si la colonne contient du texte.</li><li>Cliquez sur l'œil [[.oeil]], à gauche de la ligne, pour ouvrir un dossier (Ctrl + clic : nouvel onglet).[[12c|La liste des résultats. Les en-têtes de colonne sont entourés.]]</li></ol><p class=\"alerte\">La case « Actif » est cochée par défaut : les dossiers finalisés n'apparaissent pas. Elle est décochée sur ces captures.</p>"
+    },
+    {
+      "id": "completer-general",
+      "titre": "Compléter et clôturer le dossier AMT (onglet Général)",
+      "pages": [
+        13,
+        14
+      ],
+      "icone": "🗂️",
+      "essentiel": "<p>L'onglet « Général » s'affiche à l'ouverture du dossier. Les repères ci-dessous sont les pastilles rouges des captures.</p>[[13b|Onglet « Général », partie haute.]]<ol><li><strong>Intervenant</strong> (repère 3) : la personne responsable de l'action. Ajoutez-en d'autres dans « Intervenants » (repère 9).</li><li><strong>Objectifs</strong> (repère 4) : le détail de l'action, selon le thésaurus de Présanse.</li><li><strong>Contact Entreprise</strong> (repère 5) : la personne contact de l'adhérent, à choisir dans la liste.</li><li><strong>Informations complémentaires</strong> (repère 10) : tracez le suivi de l'intervention au fil de l'eau.</li><li><strong>Conclusion</strong> (repère 14) : les informations importantes de l'intervention.</li><li><strong>Moyens</strong> (repère 15) : proposés selon l'objectif, à retirer ou compléter. Ce sont eux que vous retrouverez à l'enregistrement du temps.[[13c|Onglet « Général », partie basse.]]</li><li><strong>Thématique</strong> (repère 7).</li><li><strong>Statut</strong> (repère 6) : faites-le évoluer pendant tout le suivi (À planifier Assistante, À planifier Intervenant, Annulé ou refusé par l'adhérent, Annulé par le service, Clôturé, En attente de validation, En attente retour Entreprise, En cours de rédaction, Rdv pris, Suivi Assistante, Traité/Suivi en cours).[[14x|La liste des statuts.]]</li></ol><p class=\"alerte\">« Annulé par le service », « Clôturé », « Annulé ou refusé par l'adhérent » et « Traité/Suivi en cours » clôturent le dossier.</p><p>La date de création (repère 1) et l'adhérent (repère 2) sont remplis automatiquement ; la copie de la demande d'intervention (repère 8) n'est pas modifiable. Si le dossier vient d'une demande, la plupart des champs sont déjà remplis.</p><p class=\"note\">Non utilisés à l'ASMT : onglets « Questionnaires » et « Analyse des risques », champs « Guide », « Processus de travail » et « Produits utilisés » (repères 11, 12 et 13).</p><h4>Les autres onglets</h4>[[13a]]<ul><li><strong>Planning AMT</strong> et <strong>Documents</strong> : voir les étapes suivantes.</li><li><strong>Enregistrement de temps</strong> : aperçu des prestations du dossier.[[18a]]</li><li><strong>Demande</strong> : reprise de la demande initiale.[[20a]]</li><li><strong>Postes de travail</strong>, <strong>Salariés</strong>, <strong>Contacts</strong> et <strong>Adhérent</strong> : comme dans la fiche adhérent.</li></ul>"
+    },
+    {
+      "id": "planifier-rdv",
+      "titre": "Planifier, modifier ou supprimer le rendez-vous ; consulter l'agenda",
+      "pages": [
+        15,
+        16,
+        17,
+        20
+      ],
+      "icone": "📅",
+      "essentiel": "<h4>Planifier</h4><ol><li>Dans le dossier AMT, ouvrez l'onglet « Planning AMT ». Votre agenda s'affiche.</li><li>Glissez la tâche de la partie droite vers le jour voulu.[[15a|La tâche à planifier est entourée, à droite.]]</li><li>La page « Créer une entité de planning » s'ouvre, déjà remplie. Ajustez les horaires (déplacement compris) et le lieu.</li><li>Besoin de matériel ou d'un véhicule de service ? Cliquez dans « Équipement », tapez les trois premières lettres et sélectionnez-le.</li><li>Cliquez sur « Sauvegarder », en haut à droite.[[15b|La page « Créer une entité de planning ».]]</li></ol><p class=\"alerte\">Un matériel ou un véhicule affiché en rouge n'est pas disponible.</p><h4>Consulter</h4><ul><li>Cliquez sur un rendez-vous : ses informations s'affichent à droite. Un rendez-vous planifié ainsi est lié au dossier : le bouton [[.crayon]] ouvre l'intervention.[[16a]]</li></ul><h4>Modifier</h4><ul><li>Sélectionnez le rendez-vous, menu [[.menu]], [[.modifier-entite]].[[16c]]</li></ul><h4>Supprimer</h4><ol><li>Double-cliquez sur le rendez-vous, menu [[.menu]] en haut à droite, « Supprimer ». Au message « Confirmez-vous la suppression de cette entité de planning sans envoi d'annulations de rendez-vous ? », cliquez sur « Oui ».[[17a]]</li><li>Dans « Sélectionner un motif d'annulation », choisissez le motif (Annulation par le service, Erreur de saisie, Annulé par l'adhérent, Autre - Replanification), justifiez si besoin, puis « OK ».[[17b]]</li></ol><h4>Votre agenda</h4><ul><li>Cliquez sur l'icône Agenda [[.agenda]] du menu principal.[[20b]]</li><li>Vous voyez toutes vos activités planifiées, où vous êtes participant. Pour chaque plage : heures de début et de fin, type d'activité, lieu et adresse, sujet, information interne.[[20c]]</li></ul>"
+    },
+    {
+      "id": "documents-dossier",
+      "titre": "Ajouter un document au dossier AMT",
+      "pages": [
+        18,
+        19
+      ],
+      "icone": "📎",
+      "essentiel": "<p>Dans le dossier AMT, onglet « Documents », cliquez sur le menu [[.menu]] : il propose « Télécharger un nouveau document », « Créer » et « Créer une demande d'intervention ».</p>[[18b|Le menu ⋮ de l'onglet « Documents ».]]<h4>Partir d'un modèle : « Créer »</h4><ul><li>Si des modèles existent dans la classe « Documents AMT », la fenêtre « Créer un document » les propose dans la liste « Modèle » (Compte rendu de visite, Courrier accompagnant la FE, Courrier de mise à disposition, Courrier refus de visite, Courrier confirmation rdv FE, DUERP…). Choisissez-en un.[[18c]]</li></ul><h4>Joindre un fichier de votre ordinateur : « Télécharger un nouveau document »</h4><ol><li>Dans « Glisser les fichiers ici ou cliquer pour télécharger », déposez ou recherchez le fichier (moins de 7 Mo).</li><li>Renseignez la classe de document. La fenêtre propose aussi les cases « Secret médical », « Publié sur le portail salariés » et « Masquer sur portail salariés ».</li><li>Cliquez sur « Commencer le téléchargement ».[[19a|La fenêtre « Créer une pièce jointe ».]]</li></ol><p class=\"alerte\">La fenêtre reste ouverte tant que vous ne cliquez pas sur « Fermer ».</p><p class=\"note\">Seuls les documents du dossier AMT s'affichent dans cet onglet.</p>"
+    },
+    {
+      "id": "enregistrer-temps",
+      "titre": "Enregistrer et suivre le temps passé",
+      "pages": [
+        21,
+        22
+      ],
+      "icone": "⏱️",
+      "essentiel": "<ol><li>Icône AMT [[.coeur]], puis « Enregistrement d'activités ». Votre agenda est dans les colonnes « Planning », vos enregistrements déjà créés dans les colonnes « Enregistrement ».[[21a]]</li><li>Glissez le rendez-vous de la colonne « Planning » vers la colonne « Enregistrement ».[[21b|La flèche rouge montre le déplacement.]]</li><li>Dans le formulaire « Enregistrement de temps » à droite, déjà rempli, corrigez si besoin la date et les heures.</li><li>Renseignez le statut de l'intervention, la sous-activité et le moyen, puis « Sauvegarder », en haut du formulaire.[[22a]]</li></ol><p class=\"alerte\">Fiche d'Entreprise : statut « Traité/Suivi en cours », sous-activité « Réalisation », moyen MAMT41 ou MAMT42. Sans ces trois valeurs, la date de la prochaine FE n'avance pas.</p><h4>Retrouver vos enregistrements</h4><ul><li>Icône AMT [[.coeur]], puis « Aperçu des prestations ». La page s'intitule « Aperçu des enregistrements de temps » : recherchez par adhérent, période, intervenant, action, activité ou cible, puis « Rechercher ».[[22b]]</li></ul>"
+    }
+  ],
+  "icone": "🤝",
+  "captures": true,
+  "retouches": {
+    "3": {
+      "caches": [
+        [
+          0.0113,
+          0.5359,
+          0.7718,
+          0.9908
+        ]
+      ]
+    },
+    "6": {
+      "caches": [
+        [
+          0.0128,
+          0.6577,
+          0.7814,
+          0.72
+        ],
+        [
+          0.3208,
+          0.8683,
+          0.7072,
+          0.8836
+        ],
+        [
+          0.0128,
+          0.9214,
+          0.8484,
+          0.994
+        ]
+      ]
+    },
+    "9": {
+      "caches": [
+        [
+          0.0347,
+          0.4009,
+          0.9772,
+          0.441
+        ],
+        [
+          0.0618,
+          0.384,
+          0.133,
+          0.4009
+        ],
+        [
+          0.4197,
+          0.384,
+          0.4724,
+          0.3998
+        ],
+        [
+          0.5152,
+          0.384,
+          0.615,
+          0.3998
+        ],
+        [
+          0.8075,
+          0.384,
+          0.8788,
+          0.3998
+        ],
+        [
+          0.9073,
+          0.384,
+          0.9772,
+          0.3998
+        ]
+      ]
+    },
+    "15": {
+      "caches": [
+        [
+          0.0212,
+          0.6545,
+          0.0808,
+          0.6668
+        ]
+      ]
+    },
+    "22": {
+      "caches": [
+        [
+          0.0126,
+          0.9562,
+          0.9895,
+          0.9946
+        ],
+        [
+          0.0189,
+          0.9393,
+          0.0632,
+          0.9531
+        ],
+        [
+          0.0695,
+          0.9393,
+          0.1579,
+          0.9531
+        ]
+      ]
+    }
+  },
+  "vues": {
+    "2a": [
+      2,
+      0.0122,
+      0.4872,
+      0.9863,
+      0.9884
+    ],
+    "3a": [
+      3,
+      0.2341,
+      0.3001,
+      0.759,
+      0.4516
+    ],
+    "4a": [
+      4,
+      0.3027,
+      0.2288,
+      0.8206,
+      0.8539
+    ],
+    "5a": [
+      5,
+      0.1935,
+      0.5007,
+      0.3861,
+      0.5894
+    ],
+    "5b": [
+      5,
+      0.1935,
+      0.6854,
+      0.3845,
+      0.9877
+    ],
+    "6a": [
+      6,
+      0.0126,
+      0.3565,
+      0.907,
+      0.5094
+    ],
+    "6b": [
+      6,
+      0.0126,
+      0.5998,
+      0.9071,
+      0.72
+    ],
+    "6c": [
+      6,
+      0.0126,
+      0.8498,
+      0.9855,
+      0.9985
+    ],
+    "7a": [
+      7,
+      0.1413,
+      0.0513,
+      0.8964,
+      0.5335
+    ],
+    "7b": [
+      7,
+      0.2757,
+      0.756,
+      0.7618,
+      0.99
+    ],
+    "8a": [
+      8,
+      0.2832,
+      0.0401,
+      0.7162,
+      0.2235
+    ],
+    "8b": [
+      8,
+      0.3687,
+      0.4059,
+      0.6314,
+      0.524
+    ],
+    "8c": [
+      8,
+      0.3745,
+      0.6314,
+      0.6256,
+      0.7764
+    ],
+    "9a": [
+      9,
+      0.1228,
+      0.0984,
+      0.5836,
+      0.1589
+    ],
+    "9b": [
+      9,
+      0.034,
+      0.2082,
+      0.9866,
+      0.4398
+    ],
+    "9c": [
+      9,
+      0.4574,
+      0.808,
+      0.6171,
+      0.9922
+    ],
+    "11a": [
+      11,
+      0.07,
+      0.1956,
+      0.9232,
+      0.5113
+    ],
+    "11b": [
+      11,
+      0.0116,
+      0.6,
+      0.9858,
+      0.9477
+    ],
+    "12a": [
+      12,
+      0.0363,
+      0.0884,
+      0.9797,
+      0.3054
+    ],
+    "12c": [
+      12,
+      0.0376,
+      0.5837,
+      0.9809,
+      0.8714
+    ],
+    "13b": [
+      13,
+      0.0122,
+      0.4155,
+      0.9892,
+      0.7634
+    ],
+    "13c": [
+      13,
+      0.0122,
+      0.7652,
+      0.9838,
+      0.9911
+    ],
+    "14x": [
+      14,
+      0.054,
+      0.2775,
+      0.9696,
+      0.5483
+    ],
+    "13a": [
+      13,
+      0.0122,
+      0.0934,
+      0.9556,
+      0.145
+    ],
+    "18a": [
+      18,
+      0.0109,
+      0.0427,
+      0.9892,
+      0.2103
+    ],
+    "20a": [
+      20,
+      0.0122,
+      0.0802,
+      0.9863,
+      0.4383
+    ],
+    "15a": [
+      15,
+      0.0114,
+      0.1133,
+      0.9888,
+      0.402
+    ],
+    "15b": [
+      15,
+      0.0108,
+      0.4849,
+      0.9882,
+      0.8282
+    ],
+    "16a": [
+      16,
+      0.0286,
+      0.0466,
+      0.9891,
+      0.3421
+    ],
+    "16c": [
+      16,
+      0.0107,
+      0.592,
+      0.9859,
+      0.9897
+    ],
+    "17a": [
+      17,
+      0.0547,
+      0.1426,
+      0.9864,
+      0.4705
+    ],
+    "17b": [
+      17,
+      0.0139,
+      0.5472,
+      0.9649,
+      0.988
+    ],
+    "20b": [
+      20,
+      0.0827,
+      0.5087,
+      0.4929,
+      0.5551
+    ],
+    "20c": [
+      20,
+      0.0122,
+      0.5799,
+      0.9877,
+      0.8451
+    ],
+    "18b": [
+      18,
+      0.394,
+      0.5817,
+      0.6048,
+      0.6634
+    ],
+    "18c": [
+      18,
+      0.1926,
+      0.6969,
+      0.9019,
+      0.93
+    ],
+    "19a": [
+      19,
+      0.1358,
+      0.1562,
+      0.8907,
+      0.6791
+    ],
+    "21a": [
+      21,
+      0.0122,
+      0.1635,
+      0.9877,
+      0.4578
+    ],
+    "21b": [
+      21,
+      0.0122,
+      0.5181,
+      0.9877,
+      0.893
+    ],
+    "22a": [
+      22,
+      0.0122,
+      0.0114,
+      0.9863,
+      0.3989
+    ],
+    "22b": [
+      22,
+      0.0122,
+      0.7798,
+      0.9878,
+      0.995
+    ],
+    "visites": [
+      5,
+      0.1507,
+      0.2803,
+      0.1772,
+      0.309
+    ],
+    "agenda": [
+      5,
+      0.1507,
+      0.3761,
+      0.1765,
+      0.404
+    ],
+    "recherche": [
+      5,
+      0.1507,
+      0.4442,
+      0.1764,
+      0.4713
+    ],
+    "coeur": [
+      6,
+      0.2686,
+      0.3122,
+      0.3031,
+      0.3362
+    ],
+    "menu": [
+      6,
+      0.5069,
+      0.5782,
+      0.5329,
+      0.595
+    ],
+    "oeil": [
+      9,
+      0.1434,
+      0.6441,
+      0.1719,
+      0.6613
+    ],
+    "goutte": [
+      9,
+      0.2007,
+      0.7584,
+      0.2429,
+      0.7854
+    ],
+    "btn-demande": [
+      10,
+      0.3351,
+      0.8162,
+      0.4842,
+      0.8642
+    ],
+    "accepter": [
+      11,
+      0.3418,
+      0.1224,
+      0.4546,
+      0.1368
+    ],
+    "ajouter": [
+      12,
+      0.6965,
+      0.0402,
+      0.8175,
+      0.0655
+    ],
+    "rechercher": [
+      12,
+      0.6859,
+      0.3477,
+      0.8359,
+      0.3757
+    ],
+    "suppr-filtres": [
+      12,
+      0.54,
+      0.3494,
+      0.6661,
+      0.376
+    ],
+    "crayon": [
+      16,
+      0.3526,
+      0.4059,
+      0.3999,
+      0.4356
+    ],
+    "modifier-entite": [
+      16,
+      0.2125,
+      0.5555,
+      0.3703,
+      0.5852
+    ]
+  }
+}
